@@ -9,7 +9,7 @@ layout: home
 <tbody>
 <tr style="border: none !important; padding:0px">
   <td style="border: none !important; padding:0.1%; width:83%">
-      Hello, I am Athindran. I am an autonomy engineer working on ML models at Aurora Innovation in Pittsburgh, PA. Previously, I completed my PhD on safety for autonomous systems at Princeton University.
+      Hello, I am Athindran. I am an autonomy engineer working on ML models at Aurora Innovation in Mountain View, CA. Previously, I completed my PhD on safety for autonomous systems at Princeton University.
 <br><br>
   <p style="text-align:left">
     <a href="PDFs/athindran_nov182026.pdf">Resume</a> /
