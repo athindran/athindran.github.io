@@ -12,7 +12,7 @@ layout: home
       Hello, I am Athindran. I am an autonomy engineer working on ML models at Aurora Innovation in Mountain View, CA. Previously, I completed my PhD on safety for autonomous systems at Princeton University.
 <br><br>
   <p style="text-align:left">
-    <a href="PDFs/athindran_nov30_2026.pdf">Resume</a> /
+    <a href="PDFs/athindran_dec5_2026.pdf">Resume</a> /
     <a href="https://scholar.google.com/citations?user=KzDwYYMAAAAJ&hl=en&oi=ao">Google Scholar</a> /
     <a href="https://github.com/athindran">Github</a> /
     <a href="https://linkedin.com/in/athindran-ramesh-kumar-33450132">LinkedIn</a>
